@@ -28,6 +28,7 @@ on:
     - cron: "37 1 * * 0,6"
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -77,6 +78,22 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: frontend
+      - name: Wait for Pages artifact to become available
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in {1..12}; do
+            count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" \
+              --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length' \
+              2>/dev/null) || count=0
+            if [ "$count" -gt 0 ]; then
+              echo "Pages artifact is available after attempt $attempt"
+              exit 0
+            fi
+            if [ "$attempt" -lt 12 ]; then sleep 5; fi
+          done
+          echo "Pages artifact was uploaded but is not yet visible to deployment" >&2
+          exit 1
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
