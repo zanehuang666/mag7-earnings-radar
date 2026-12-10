@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-10T06:29:56+00:00",
+  "generated_at": "2026-12-10T15:57:42+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -3841,8 +3841,8 @@
             "url": "https://investor.atmeta.com/"
           },
           "forecast": {
-            "eps": "$8.14",
-            "analyst_count": "11",
+            "eps": "$8.12",
+            "analyst_count": "12",
             "session": "time-not-supplied"
           },
           "date_range": {},
@@ -4027,25 +4027,23 @@
           "ticker": "GOOGL",
           "company": "Alphabet",
           "date": "2027-02-03",
-          "fiscal_period": "Projected quarter +1",
-          "status": "projected",
-          "date_confidence": "projected",
+          "fiscal_period": "Dec/2026",
+          "status": "estimated",
+          "date_confidence": "estimated",
           "source": {
-            "label": "Historical cadence projection",
-            "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制"
+            "label": "Nasdaq earnings calendar",
+            "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-03"
           },
           "ir_source": {
             "label": "Alphabet IR",
             "url": "https://abc.xyz/investor/"
           },
           "forecast": {
-            "method": "same_quarter_plus_52_weeks",
-            "cadence_days_fallback": 94
+            "eps": "$3.11",
+            "analyst_count": "14",
+            "session": "time-not-supplied"
           },
-          "date_range": {
-            "from": "2027-01-27",
-            "to": "2027-02-10"
-          },
+          "date_range": {},
           "preview": {
             "verdict": "Alphabet 财报前检查清单（简版）",
             "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
@@ -9039,8 +9037,8 @@
   },
   "sync": {
     "reported_count": 84,
-    "projected_count": 25,
-    "estimated_count": 3,
+    "projected_count": 24,
+    "estimated_count": 4,
     "confirmed_count": 0,
     "source": "Nasdaq public earnings endpoints",
     "errors": [],
@@ -9053,26 +9051,81 @@
       "周末 09:37 心跳验证"
     ],
     "run": {
-      "trigger": "push",
-      "run_id": "48487676339",
-      "url": "https://github.com/zanehuang666/mag7-earnings-radar/actions/runs/48487676339"
+      "trigger": "schedule",
+      "run_id": "48586408555",
+      "url": "https://github.com/zanehuang666/mag7-earnings-radar/actions/runs/48586408555"
     },
     "source_check": {
-      "checked_at": "2026-12-10T06:29:56+00:00",
+      "checked_at": "2026-12-10T15:57:42+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
-      "future_observed": 3
+      "future_observed": 4
     },
     "audit": {
-      "previous_generated_at": "2026-12-10T04:32:15+00:00",
-      "current_generated_at": "2026-12-10T06:29:56+00:00",
+      "previous_generated_at": "2026-12-10T06:29:56+00:00",
+      "current_generated_at": "2026-12-10T15:57:42+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
-      "content_change_count": 0,
+      "content_change_count": 6,
       "date_changes": [],
-      "status_changes": [],
-      "field_changes": [],
+      "status_changes": [
+        {
+          "id": "googl-2027-02-03",
+          "ticker": "GOOGL",
+          "date": "2027-02-03",
+          "fiscal_period": "Dec/2026",
+          "from": "projected",
+          "to": "estimated"
+        }
+      ],
+      "field_changes": [
+        {
+          "id": "googl-2027-02-03",
+          "ticker": "GOOGL",
+          "date": "2027-02-03",
+          "field": "eps_forecast",
+          "label": "EPS 预期",
+          "from": null,
+          "to": "$3.11"
+        },
+        {
+          "id": "googl-2027-02-03",
+          "ticker": "GOOGL",
+          "date": "2027-02-03",
+          "field": "analyst_count",
+          "label": "分析师数量",
+          "from": null,
+          "to": "14"
+        },
+        {
+          "id": "googl-2027-02-03",
+          "ticker": "GOOGL",
+          "date": "2027-02-03",
+          "field": "session",
+          "label": "发布时间段",
+          "from": null,
+          "to": "time-not-supplied"
+        },
+        {
+          "id": "meta-2027-01-27",
+          "ticker": "META",
+          "date": "2027-01-27",
+          "field": "eps_forecast",
+          "label": "EPS 预期",
+          "from": "$8.14",
+          "to": "$8.12"
+        },
+        {
+          "id": "meta-2027-01-27",
+          "ticker": "META",
+          "date": "2027-01-27",
+          "field": "analyst_count",
+          "label": "分析师数量",
+          "from": "11",
+          "to": "12"
+        }
+      ],
       "added_events": [],
       "removed_events": [],
       "heartbeat_changed": true
