@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-10T15:57:42+00:00",
+  "generated_at": "2026-12-11T06:47:56+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -41,7 +41,7 @@
   "calendar": {
     "formal": {
       "label": "正式日历",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "message": "历史日期来自 Nasdaq 日历并由最近四季接口自动校准；未来日期明确标记为预计，最终以公司 IR 为准。",
       "events": [
         {
@@ -9052,80 +9052,25 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "48586408555",
-      "url": "https://github.com/zanehuang666/mag7-earnings-radar/actions/runs/48586408555"
+      "run_id": "48730984797",
+      "url": "https://github.com/zanehuang666/mag7-earnings-radar/actions/runs/48730984797"
     },
     "source_check": {
-      "checked_at": "2026-12-10T15:57:42+00:00",
+      "checked_at": "2026-12-11T06:47:56+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
       "future_observed": 4
     },
     "audit": {
-      "previous_generated_at": "2026-12-10T06:29:56+00:00",
-      "current_generated_at": "2026-12-10T15:57:42+00:00",
+      "previous_generated_at": "2026-12-10T15:57:42+00:00",
+      "current_generated_at": "2026-12-11T06:47:56+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
-      "content_change_count": 6,
+      "content_change_count": 0,
       "date_changes": [],
-      "status_changes": [
-        {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
-          "fiscal_period": "Dec/2026",
-          "from": "projected",
-          "to": "estimated"
-        }
-      ],
-      "field_changes": [
-        {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": null,
-          "to": "$3.11"
-        },
-        {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
-          "field": "analyst_count",
-          "label": "分析师数量",
-          "from": null,
-          "to": "14"
-        },
-        {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
-          "field": "session",
-          "label": "发布时间段",
-          "from": null,
-          "to": "time-not-supplied"
-        },
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": "$8.14",
-          "to": "$8.12"
-        },
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "field": "analyst_count",
-          "label": "分析师数量",
-          "from": "11",
-          "to": "12"
-        }
-      ],
+      "status_changes": [],
+      "field_changes": [],
       "added_events": [],
       "removed_events": [],
       "heartbeat_changed": true
