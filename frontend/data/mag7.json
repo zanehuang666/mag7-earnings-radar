@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T06:47:13+00:00",
+  "generated_at": "2026-12-12T16:05:32+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -9048,19 +9048,19 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "48943105125",
-      "url": "https://github.com/zanehuang666/mag7-earnings-radar/actions/runs/48943105125"
+      "run_id": "48995011378",
+      "url": "https://github.com/zanehuang666/mag7-earnings-radar/actions/runs/48995011378"
     },
     "source_check": {
-      "checked_at": "2026-12-12T06:47:13+00:00",
+      "checked_at": "2026-12-12T16:05:32+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
       "future_observed": 6
     },
     "audit": {
-      "previous_generated_at": "2026-12-11T17:08:27+00:00",
-      "current_generated_at": "2026-12-12T06:47:13+00:00",
+      "previous_generated_at": "2026-12-12T06:47:13+00:00",
+      "current_generated_at": "2026-12-12T16:05:32+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
       "content_change_count": 0,
